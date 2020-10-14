@@ -1,4 +1,5 @@
-##Visión 3D
+## Visión 3D
+
 En la última capacitacoón vimos Visión 3D y el uso de la cámara para interactuar con el mundo. Esto mediante algo de geometría en 3D visualizando la cámara pinhole. También el viernes hicimos una actividad de reflexión y discusión ética mediante una app ideada por gente de nuestra queridísima FEN. La misión de esta semana consistió en implementar un freno de seguridad usando la detección de patos de la semana pasada, con tal de que ningún inmigrante pueda ser lastimado.
 
 Enfrenté el desafío leyendo minusciosamente el README.md del capítulo 4 y el pdf de la capacitación. Luego fui modificando el módulo de python hasta completarlo con lo que se pedía y con mi código de la semana pasada. Fui completando y arreglando todo hasta que funcionara, y asegurándome que funcionara bien monitoreando lo que veía y lo que se reportaba en el simulador. 
